@@ -1,0 +1,15 @@
+# Ignore the Virtual Environment (Too big)
+venv/
+env/
+
+# Ignore Python Cache (Useless)
+__pycache__/
+*.pyc
+
+# ⚠️ SECURITY: Ignore Session & Credentials
+session_data
+*.env
+
+# Ignore Output Data (Privacy)
+*.csv
+leads_*.csv
